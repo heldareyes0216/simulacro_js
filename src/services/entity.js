@@ -1,7 +1,7 @@
 const URL_API = "http://localhost:3000/projects";
 
 // petición GET para descargar todos los proyectos cargados en el servidor
-export async function gettAllProjects(URL_API) {
+export async function getAllProjects(URL_API) {
     try {
         const response = await fetch(URL_API);
         if (!response.ok) throw new Error("No se puod obtener la lista de proyectos");

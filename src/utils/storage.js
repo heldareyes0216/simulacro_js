@@ -11,6 +11,6 @@ export function getUserSession() {
 }
 
 // elimina la sesión del almacenamiento para el desloqueo
-export function clearuserSession() {
+export function clearUserSession() {
     localStorage.removeItem("curentUser");
 }
