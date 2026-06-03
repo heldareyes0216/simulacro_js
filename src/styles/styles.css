@@ -1,4 +1,5 @@
 /* Modificamos la tipografía general del sitio */
+@import "tailwindcss";
 body {
   font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   background-color: #f1f5f9 !important; /* Gris suave de fondo para dar contraste */

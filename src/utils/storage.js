@@ -1,6 +1,6 @@
 
 // guardas el usuario conviertiedo el objeto js a texto plano (JSON)
-export function saveUserSesion(user) {
+export function saveUserSession(user) {
     localStorage.setItem("currentUser", JSON.stringify(user));
 }
 
