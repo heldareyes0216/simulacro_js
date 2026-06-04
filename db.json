@@ -17,18 +17,11 @@
   ],
   "projects": [
     {
-      "id": "101",
-      "name": "The Shattered Riffs Web",
-      "description": "Optimización del responsive design para el sitio oficial de la banda.",
+      "name": "riwi prueba",
+      "description": "solo es prueba",
       "status": "In Progress",
-      "assignedTo": "2"
-    },
-    {
-      "id": "102",
-      "name": "Módulo de Certificaciones Riwi",
-      "description": "Desarrollo de la arquitectura modular y enrutamiento seguro para descargas.",
-      "status": "Completed",
-      "assignedTo": "1"
+      "id": "iQgbPc6lVL0"
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

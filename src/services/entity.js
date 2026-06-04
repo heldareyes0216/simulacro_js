@@ -1,7 +1,7 @@
 const URL_API = "http://localhost:3000/projects";
 
 // petición GET para descargar todos los proyectos cargados en el servidor
-export async function getAllProjects(URL_API) {
+export async function getAllProjects() {
     try {
         const response = await fetch(URL_API);
         if (!response.ok) throw new Error("No se puod obtener la lista de proyectos");
@@ -21,6 +21,23 @@ export async function deleteProjectById(id) {
         return response.ok; // devuelve true si está bien
     } catch (error) {
         console.error("Error en deleteProjectbyId:", error);
+        return false;
+    }
+}
+
+// Petición POST para guardar un nuevo proyecto en el servidor
+export async function createProject(projectData) {
+    try {
+        const response = await fetch(URL_API, {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(projectData)
+        });
+        return response.ok; // Devuelve true si se guardó con éxito
+    } catch (error) {
+        console.error("Error en createProject:", error);
         return false;
     }
 }
